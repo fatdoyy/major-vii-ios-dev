@@ -1,3 +1,5 @@
+
+
 # Major VII - iOS App
 
 Major VII is an app made for independent music artists and their fans. 
@@ -11,4 +13,4 @@ Get notified when artists are playing shows, selling merchs or even street perfo
 ## Installation
 
 Clone the project and open ```.xcworkspace``` file. <br /><br />
-**Note:** Run ```pod install``` & add your own API Keys for GoogleMaps
+**Note:** Run ```pod install``` & add your own API Keys for GoogleMaps in `AppConfig.plist`
